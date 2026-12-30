@@ -20,5 +20,4 @@
 - 天秤や移動床、ドリルが近づいてきたら音を大きくするなどのギミック
 
 ## プレイ動画
-[動画はこちら](動画のURL)
-
+[▶ プレイ動画を見る](https://drive.google.com/file/d/1LkPn9k4eiLuxIZeYD5mXcTLEE-dH4DS3/view)
